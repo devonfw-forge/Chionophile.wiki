@@ -17,6 +17,11 @@ Each of these parts can be executed through *PowerShell* by executing the follow
 * [launch_docker.ps1](https://github.com/devonfw-forge/Chionophile/blob/main/deployment/launch_docker.ps1)
 * [launch_wasm.ps1](https://github.com/devonfw-forge/Chionophile/blob/main/deployment/launch_wasm.ps1). **Requirements:** subo (wsl)
 
+
 The process used in the scripts consists in measuring the idle consumption for 5 minutes, then it launches all the backends sequentially and for each one it tests the two created benchmarks. Finally a process is applied to the generated files in order to remove unnecessary information (cleaner.py).
+
+Also, to get power consumption for an edge architecture, a service available [here](https://github.com/devonfw-forge/Chionophile/tree/main/push_to_the_edges/powertop_manager) must be launch in both servers (central and edge) using cargo. Then, the measurements will be triggered by running and setting the ip of each server:
+
+* [launch_cloud_edge_esge.ps1](https://github.com/devonfw-forge/Chionophile/blob/main/deployment/launch_cloud_edge_edge.ps1).
 
 > **Warning:** All the scripts were developed and tested on windows together with rancher desktop to use docker and wsl environment. They are probably not ready to be run directly on other operating systems.
