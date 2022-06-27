@@ -6,6 +6,15 @@ This page shows how to deploy and test all the backend software developed in thi
 - wsl
 - Rancher Desktop
 - python3
+
+Regarding the deployment of the backends developed with different programming languages ​​and technologies, the execution of the benchmarks and the processing of results, several scripts were created to automate the entire process. 
+
+The deployment is made up of 3 parts, the backends launched locally as part of the operating system, the backends in docker as containers and the JTQ migrated to wasm using rust. 
+
+Each of these parts can be executed through *PowerShell* by executing the following scripts respectively (Git Bash needs to be set as the default program to execute files with extension *.sh*):
+
+* [launch_local.ps1](https://github.com/devonfw-forge/Chionophile/blob/main/deployment/launch_local.ps1)
+    
 - node
 - npm
 - java (jdk 11)
@@ -15,13 +24,6 @@ This page shows how to deploy and test all the backend software developed in thi
 - cargo
 - subo (wsl)
 
-Regarding the deployment of the backends developed with different programming languages ​​and technologies, the execution of the benchmarks and the processing of results, several scripts were created to automate the entire process. 
-
-The deployment is made up of 3 parts, the backends launched locally as part of the operating system, the backends in docker as containers and the JTQ migrated to wasm using rust. 
-
-Each of these parts can be executed through *PowerShell* by executing the following scripts respectively (Git Bash needs to be set as the default program to execute files with extension *.sh*):
-
-* [launch_local.ps1](https://github.com/devonfw-forge/Chionophile/blob/main/deployment/launch_local.ps1)
 * [launch_docker.ps1](https://github.com/devonfw-forge/Chionophile/blob/main/deployment/launch_docker.ps1)
 * [launch_wasm.ps1](https://github.com/devonfw-forge/Chionophile/blob/main/deployment/launch_wasm.ps1)
 
