@@ -95,11 +95,11 @@ The aws branch of the [Github action](https://github.com/econesag/api_benchmark/
 
 The action just needs the next env variables to be set:
 
-- INPUT_NAMESPACE
+- INPUT_NAMESPACE (ex: "AWS/EC2")
 - AWS_ACCESS_KEY_ID
-- AWS_SECRET_ACCESS_KEY
-- AWS_DEFAULT_REGION
-- config (config.yaml)
+- AWS_SECRET_ACCESS_KEY 
+- AWS_DEFAULT_REGION (ex: eu-west-1)
+- config (default=config.yaml)
 
 This variables are needed to access cloudwatch and get the cpu utilization of the desired instance.
 
