@@ -1,6 +1,6 @@
 # Contents
 * [Introduction][home]
-* [Deploying the servers][techdocs]
+* [Deployment][deployment]
 * [Launching the benchmarks][techdocs]
 * [Working with the Github Action][techdocs]
 > * [Usage of the generic benchmark][techdocs]
@@ -8,5 +8,5 @@
 > * [Usage with an on-premises server][techdocs]
 
 [home]: https://github.com/devonfw-forge/Chionophile/wiki
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
+[deployment]: https://github.com/devonfw-forge/Chionophile/wiki/Deployment
 [usermanual]: https://github.com/myproject/wiki/User-manual
