@@ -5,7 +5,7 @@
 * [Working with the Github Action][techdocs]
 > * [Usage of the generic benchmark][techdocs]
 > * [Usage with AWS][techdocs]
-> * [Usage with an on-premises server]
+> * [Usage with an on-premises server][techdocs]
 
 [home]: https://github.com/myproject/wiki/Home
 [techdocs]: https://github.com/myproject/wiki/Technical-documentation
