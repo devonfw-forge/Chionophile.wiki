@@ -1,3 +1,3 @@
-# Benchmark 1
+## Benchmark 1
 
-# Benchmark 2
+## Benchmark 2
