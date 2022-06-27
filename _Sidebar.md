@@ -1,11 +1,11 @@
 # Contents
 * [Introduction][home]
 * [Deployment][deployment]
-* [Launching the benchmarks][techdocs]
-* [Working with the Github Action][techdocs]
-> * [Usage of the generic benchmark][techdocs]
-> * [Usage with AWS][techdocs]
-> * [Usage with an on-premises server][techdocs]
+* [Launching the benchmarks][action]
+* [Working with the Github Action][action]
+> * [Usage of the generic benchmark][action]
+> * [Usage with AWS][action]
+> * [Usage with an on-premises server][action]
 
 [home]: https://github.com/devonfw-forge/Chionophile/wiki
 [deployment]: https://github.com/devonfw-forge/Chionophile/wiki/Deployment
