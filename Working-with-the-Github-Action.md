@@ -89,3 +89,14 @@ A complete example of the usage is found in [this repo](https://github.com/airhe
 ## Usage with AWS
 
 The aws branch of the [Github action](https://github.com/econesag/api_benchmark/tree/aws) can estimate the consumption of your backend server deployed in an EC2 instance.
+
+The action just needs the next env variables to be set:
+
+- INPUT_NAMESPACE
+- AWS_ACCESS_KEY_ID
+- AWS_SECRET_ACCESS_KEY
+- AWS_DEFAULT_REGION
+- config (config.yaml)
+
+This variables are needed to access cloudwatch and get the cpu utilization of the desired instance.
+
