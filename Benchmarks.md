@@ -1,4 +1,4 @@
-Two benchmarks were build using the goose framework with rust and are executed for different purposes:
+Two benchmarks were built using the Goose Framework with Rust, which are executed for different purposes:
 ### Energy consumption benchmark: 
 For 5 minutes the application will receive 14 requests per second. Maintaining this request rate will show how the different backends perform under the same load.
 
