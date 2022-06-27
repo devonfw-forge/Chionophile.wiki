@@ -10,4 +10,4 @@ Each of these parts can be executed through *PowerShell* by executing the follow
 
 The process used in the scripts consists in measuring the idle consumption for 5 minutes, then it launches all the backends sequentially and for each one it tests the two created benchmarks. Finally a process is applied to the generated files in order to remove unnecessary information (cleaner.py).
 
-> Note: All the scripts were developed and tested on windows together with rancher desktop to use docker and wsl environment. They are probably not ready to be run directly on other operating systems.
+> **Warning:** All the scripts were developed and tested on windows together with rancher desktop to use docker and wsl environment. They are probably not ready to be run directly on other operating systems.
