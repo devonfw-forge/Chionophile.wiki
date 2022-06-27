@@ -1,3 +1,18 @@
+## Requirements
+- Windows OS with powershell
+- git bash
+- wsl
+- Rancher Desktop
+- python3
+- node
+- npm
+- java (jdk 11)
+- maven
+- pip
+- rust
+- cargo
+- subo (wsl)
+
 Regarding the deployment of the backends developed with different programming languages ​​and technologies, the execution of the benchmarks and the processing of results, several scripts were created to automate the entire process. 
 
 The deployment is made up of 3 parts, the backends launched locally as part of the operating system, the backends in docker as containers and the JTQ migrated to wasm using rust. 
