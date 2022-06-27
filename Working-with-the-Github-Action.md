@@ -66,7 +66,7 @@ For example:
   
 ## Usage with an On-Premises server
 
-The [Github action](https://github.com/econesag/api_benchmark) can accurately measure the consumption of your BackEnd software in a Windows On-Premises server, using Intel Power Gadget as the measuring tool. There is no need to add the whole workflow to your project, because it can be added as a remote workflow.
+The main branch of the [Github action](https://github.com/econesag/api_benchmark) can accurately measure the consumption of your BackEnd software in a Windows On-Premises server, using Intel Power Gadget as the measuring tool. There is no need to add the whole workflow to your project, because it can be added as a remote workflow.
 
 A complete example of the usage is found in [this repo](https://github.com/airherna/github_actions_test), which contains the Rust JTQ developed for the Chionophile project, along with a configured benchmark.
 
@@ -88,3 +88,4 @@ A complete example of the usage is found in [this repo](https://github.com/airhe
 
 ## Usage with AWS
 
+The aws branch of the [Github action](https://github.com/econesag/api_benchmark/tree/aws) can estimate the consumption of your backend server deployed in an EC2 instance.
