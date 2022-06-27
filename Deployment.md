@@ -1,0 +1,13 @@
+# Deployment
+
+Regarding the deployment of the backends developed with different programming languages ​​and technologies, the execution of the benchmarks and the processing of results, several scripts were created to automate the entire process. 
+
+The deployment is made up of 3 parts, the backends launched locally as part of the operating system, the backends in docker as containers and the JTQ migrated to wasm using rust. 
+
+Each of these parts can be executed through *PowerShell* by executing the following scripts respectively:
+
+* launch_local.ps1
+* launch_docker.ps1
+* launch_wasm.ps1
+
+The process used in the scripts consists in measuring the idle consumption for 5 minutes, then it launches all the backends sequentially and for each one it tests the two created benchmarks. Finally a process is applied to the generated files in order to remove unnecessary information (cleaner.py).
