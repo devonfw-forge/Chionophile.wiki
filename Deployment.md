@@ -4,8 +4,8 @@ The deployment is made up of 3 parts, the backends launched locally as part of t
 
 Each of these parts can be executed through *PowerShell* by executing the following scripts respectively:
 
-* launch_local.ps1
-* launch_docker.ps1
-* launch_wasm.ps1
+* [launch_local.ps1](https://github.com/devonfw-forge/Chionophile/blob/main/deployment/launch_local.ps1)
+* [launch_docker.ps1](https://github.com/devonfw-forge/Chionophile/blob/main/deployment/launch_docker.ps1)
+* [launch_wasm.ps1](https://github.com/devonfw-forge/Chionophile/blob/main/deployment/launch_wasm.ps1)
 
 The process used in the scripts consists in measuring the idle consumption for 5 minutes, then it launches all the backends sequentially and for each one it tests the two created benchmarks. Finally a process is applied to the generated files in order to remove unnecessary information (cleaner.py).
