@@ -1,3 +1,5 @@
+This page shows how to deploy and test all the backend software developed in this project
+
 ## Requirements
 - Windows OS with powershell
 - git bash
