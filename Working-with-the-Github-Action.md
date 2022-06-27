@@ -1,5 +1,3 @@
-# Working with the Github Action
-
 In this page we will explore how our Github Action for measuring energy efficiency works and how to use it.
 
 ## Usage of the generic benchmark
