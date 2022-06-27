@@ -1,6 +1,7 @@
 Two benchmarks were build using the goose framework with rust and are executed for different purposes:
 ### Energy consumption benchmark: 
 For 5 minutes the application will receive 14 requests per second. Maintaining this request rate will show how the different backends perform under the same load.
+
 **Benchmark settings:**
 ~~~
 .set_default(GooseDefault::Host, "http://localhost:8081/jumpthequeue/services/rest/")?
@@ -17,6 +18,7 @@ For 5 minutes the application will receive 14 requests per second. Maintaining t
 ~~~
 ### Performance benchmark: 
 Backends will receive as many requests as possible. This will show the maximum load capacity for each language.
+
 **Benchmark settings:**
 ~~~
 .set_default(GooseDefault::Host, "http://localhost:8081/jumpthequeue/services/rest/")?
@@ -30,3 +32,7 @@ Backends will receive as many requests as possible. This will show the maximum l
 .set_default(GooseDefault::StatusCodes, true)?
 .set_default(GooseDefault::ReportFile, "report.html")?;
 ~~~
+
+------------------
+
+> **Note:** each benchmark will create at the of execution a result html file, a goose-requests log file and a goose-error.log file. Additionally, two more benchmarks were created for compatibility with the .NET backend. 
