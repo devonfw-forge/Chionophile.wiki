@@ -9,5 +9,5 @@
 
 [home]: https://github.com/devonfw-forge/Chionophile/wiki
 [deployment]: https://github.com/devonfw-forge/Chionophile/wiki/Deployment
-[techdocs]: https://github.com/devonfw-forge/Chionophile/wiki
+[action]: https://github.com/devonfw-forge/Chionophile/wiki/Working-with-the-Github-Action
 [usermanual]: https://github.com/myproject/wiki/User-manual
