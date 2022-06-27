@@ -35,4 +35,4 @@ Backends will receive as many requests as possible. This will show the maximum l
 
 ------------------
 
-> **Note:** each benchmark will create at the of execution a result html file, a goose-requests log file and a goose-error.log file. Additionally, two more benchmarks were created for compatibility with the .NET backend. 
+> **Note:** Each benchmark will create as a result a HTML file, a goose-requests.log file and a goose-error.log file. Additionally, two more benchmarks were created for compatibility with the .NET backend. 
