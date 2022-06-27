@@ -9,7 +9,7 @@
 
 [home]: https://github.com/devonfw-forge/Chionophile/wiki
 [deployment]: https://github.com/devonfw-forge/Chionophile/wiki/Deployment
-[benchmarks]: https://github.com/devonfw-forge/Chionophile/wiki/Benchmarks
+[benchmarks]: https://github.com/devonfw-forge/Chionophile/wiki/Launching-the-Benchmarks
 [action]: https://github.com/devonfw-forge/Chionophile/wiki/Working-with-the-Github-Action
 [action-generic]: https://github.com/devonfw-forge/Chionophile/wiki/Working-with-the-Github-Action#usage-of-the-generic-benchmark
 [action-on-premise]: https://github.com/devonfw-forge/Chionophile/wiki/Working-with-the-Github-Action#usage-with-an-on-premises-server
