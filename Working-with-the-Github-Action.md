@@ -1,4 +1,5 @@
-In this page we will explore how our Github Action for measuring energy efficiency works and how to use it.
+In this page we will explore how our Github Action for measuring energy efficiency works and how to use it. 
+A complete example of the usage is found in [this repo](https://github.com/airherna/github_actions_test), which contains the Rust JTQ developed for the Chionophile project, along with a configured benchmark.
 
 ## Usage of the generic benchmark
 
@@ -64,11 +65,13 @@ For example:
  6. If delete_end_slash is true, it makes a DELETE request with this URL: **/visitormanagement/v1/visitor/123/**
  7. If delete_end_slash is false, it makes a DELETE request with this URL: **/visitormanagement/v1/visitor/123**
   
+A functioning example of a config.yaml file can be found [here](https://github.com/airherna/github_actions_test/blob/main/config.yaml).
+
 ## Usage with an On-Premises server
 
 The main branch of the [Github action](https://github.com/econesag/api_benchmark) can accurately measure the consumption of your BackEnd software in a Windows On-Premises server, using Intel Power Gadget as the measuring tool. There is no need to add the whole workflow to your project, because it can be added as a remote workflow.
 
-A complete example of the usage is found in [this repo](https://github.com/airherna/github_actions_test), which contains the Rust JTQ developed for the Chionophile project, along with a configured benchmark.
+
 
 ### Requisites
 
