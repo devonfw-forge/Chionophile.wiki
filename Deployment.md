@@ -2,7 +2,7 @@ Regarding the deployment of the backends developed with different programming la
 
 The deployment is made up of 3 parts, the backends launched locally as part of the operating system, the backends in docker as containers and the JTQ migrated to wasm using rust. 
 
-Each of these parts can be executed through *PowerShell* by executing the following scripts respectively:
+Each of these parts can be executed through *PowerShell* by executing the following scripts respectively (Git Bash needs to be set as the default program to execute files with extension *.sh*):
 
 * [launch_local.ps1](https://github.com/devonfw-forge/Chionophile/blob/main/deployment/launch_local.ps1)
 * [launch_docker.ps1](https://github.com/devonfw-forge/Chionophile/blob/main/deployment/launch_docker.ps1)
